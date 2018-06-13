@@ -1,6 +1,6 @@
 XML files in CORE are organized by declaration type into different sections. The XML sections are enumerated below
 
-### <states>
+### \<states>
 
 Definitions for global states. For example, the section:
 ```XML
