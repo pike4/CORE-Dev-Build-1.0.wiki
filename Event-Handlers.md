@@ -34,7 +34,8 @@ for example:
    </argTypes>
 </handleEvent>
 ```
-would define an EventHandler with a prototype equivalent to: `handleEvent(int x, int y, bool isOpen);`
+would define an EventHandler with a prototype equivalent to:
+`handleEvent(int x, int y, bool isOpen);`
 
 ### file
 The file to be run when triggered
