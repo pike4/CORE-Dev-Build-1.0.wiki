@@ -48,3 +48,6 @@ An EventHandler that runs a lua script when triggered. Runs in the global contex
 
 #### entityScript
 Runs a lua script when triggered. Runs in the context of an individual entity and has access to all of its data
+
+## Usage
+Once defined, an EventHandler can be attached to an Entity in this way:
