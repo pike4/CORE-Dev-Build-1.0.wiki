@@ -1,6 +1,6 @@
 Event handlers are an object class that attach to an entity or room, receive events, and respond with the appropriate action.
 
-### XML Format
+## XML Format
 
 The argument format for all EventHandlers must first be defined in a `<eventHandlers>` section before they can be attached to an Entity. The format is:
 ```XML
@@ -15,7 +15,7 @@ The argument format for all EventHandlers must first be defined in a `<eventHand
 </$NAME>
 ```
 
-### Arguments
+### \<argNames> and \<argTypes>
 `<argNames>` is simply an ordered list of argument names that the eventHandler will accept.
 `<argTypes>` is an ordered list of data types defining the argument list
 
@@ -37,10 +37,10 @@ for example:
 would define an EventHandler with a prototype equivalent to:
 `handleEvent(int x, int y, bool isOpen);`
 
-### file
+### \<file>
 The file to be run when triggered
 
-### type
+### \<type>
 `<type>` defines the kind of EventHandler this is and which context it will run in. There are currently two types of EventHandler:
 
 #### script
